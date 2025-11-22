@@ -93,11 +93,3 @@ Or open the .ipynb versions in Jupyter Notebook or VS Code.
 ## License
 
 MIT License
-
-If you want, I can also create:
-
-- `requirements.txt`
-- badges (GitHub stars, Python version, notebook support)
-- professional screenshots section
-
-Would you like those added?
